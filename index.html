@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GradeIQ AI - AI-Powered Civil Construction Takeoffs</title>
+    <meta name="description" content="Upload plans. Get accurate quantities. Win more bids. AI-powered takeoff software for civil contractors.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-up { animation: fadeInUp 0.6s ease-out forwards; }
+        .delay-1 { animation-delay: 0.1s; opacity: 0; }
+        .delay-2 { animation-delay: 0.2s; opacity: 0; }
+        .delay-3 { animation-delay: 0.3s; opacity: 0; }
+        .delay-4 { animation-delay: 0.4s; opacity: 0; }
+        .gradient-text {
+            background: linear-gradient(to right, #3b82f6, #f97316);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .grid-pattern {
+            background-image:
+                linear-gradient(to right, rgba(148, 163, 184, 0.1) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(148, 163, 184, 0.1) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .feature-img {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 0.75rem 0.75rem 0 0;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-white">
+    <nav class="fixed w-full top-0 z-50 bg-slate-950/80 backdrop-blur-xl border-b border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center gap-2">
+                    <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-orange-500 rounded-lg flex items-center justify-center">
+                        <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <span class="font-bold text-lg">GradeIQ AI</span>
+                </div>
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#features" class="text-slate-300 hover:text-white transition">Features</a>
+                    <a href="#how-it-works" class="text-slate-300 hover:text-white transition">How It Works</a>
+                    <a href="#pricing" class="text-slate-300 hover:text-white transition">Pricing</a>
+                </div>
+                <a href="/app" class="px-4 py-2 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 rounded-lg font-medium transition">
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <div class="absolute inset-0 grid-pattern opacity-30"></div>
+        <div class="max-w-7xl mx-auto relative">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold mb-6 fade-in-up">
+                        AI-Powered Takeoffs for
+                        <span class="gradient-text">Civil Construction</span>
+                    </h1>
+                    <p class="text-xl sm:text-2xl text-slate-300 mb-8 fade-in-up delay-1">
+                        Upload plans. Get accurate quantities. Win more bids.<br>
+                        <span class="text-slate-400">Save 80% of your time on manual takeoffs.</span>
+                    </p>
+                    <div class="flex flex-col sm:flex-row items-start gap-4 mb-8 fade-in-up delay-2">
+                        <a href="/app" class="px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 rounded-lg font-medium text-lg transition inline-flex items-center gap-2">
+                            Start Free Trial
+                            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                            </svg>
+                        </a>
+                        <a href="#how-it-works" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 rounded-lg font-medium text-lg transition">
+                            Watch Demo
+                        </a>
+                    </div>
+                    <div class="flex flex-wrap gap-4 text-sm text-slate-400 fade-in-up delay-3">
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            14-day free trial
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            No credit card required
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <svg class="w-5 h-5 text-green-400" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Cancel anytime
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-in-up delay-4">
+                    <img src="https://images.unsplash.com/photo-1517089596392-fb9a9033e05b?w=800&h=600&fit=crop" alt="Aerial view of construction site with heavy equipment" class="rounded-2xl shadow-2xl border border-slate-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">Everything You Need to <span class="gradient-text">Win More Bids</span></h2>
+                <p class="text-xl text-slate-400">Powerful features designed for civil contractors</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl overflow-hidden hover:border-blue-500/50 transition">
+                    <img src="https://images.unsplash.com/photo-1542621334-a254cf47733d?w=600&h=400&fit=crop" alt="Construction blueprints and plans" class="feature-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">⚡ AI Plan Recognition</h3>
+                        <p class="text-slate-400">Upload PDF, DWG, or LandXML files. Our AI instantly recognizes utilities, contours, and construction elements.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl overflow-hidden hover:border-orange-500/50 transition">
+                    <img src="https://images.unsplash.com/photo-1503708928676-1cb796a0891e?w=600&h=400&fit=crop" alt="Yellow excavator performing earthwork" class="feature-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">📊 Automated Takeoffs</h3>
+                        <p class="text-slate-400">Get accurate quantities for utilities, earthwork, paving, and erosion control in minutes, not hours.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl overflow-hidden hover:border-green-500/50 transition">
+                    <img src="https://images.unsplash.com/photo-1764524331704-c7a0d17067dd?w=600&h=400&fit=crop" alt="Underground utility pipes and construction" class="feature-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">🚰 Utility Detection</h3>
+                        <p class="text-slate-400">Automatically identify storm, sanitary, and water lines. Extract pipe sizes, materials, and invert elevations.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl overflow-hidden hover:border-purple-500/50 transition">
+                    <img src="https://images.unsplash.com/photo-1517089152318-42ec560349c0?w=600&h=400&fit=crop" alt="Aerial view of dump trucks at construction site" class="feature-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">🏔️ Earthwork Analysis</h3>
+                        <p class="text-slate-400">Calculate cut/fill volumes, analyze grading, and generate earthwork reports with confidence.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl overflow-hidden hover:border-cyan-500/50 transition">
+                    <img src="https://images.unsplash.com/photo-1772600110243-f4e1349259b6?w=600&h=400&fit=crop" alt="Construction workers at job site" class="feature-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">📱 Mobile Field Access</h3>
+                        <p class="text-slate-400">Access your takeoffs and projects from any device. Perfect for on-site verification and coordination.</p>
+                    </div>
+                </div>
+
+                <div class="bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl overflow-hidden hover:border-yellow-500/50 transition">
+                    <img src="https://images.unsplash.com/photo-1759579478942-a6992a87fb8f?w=600&h=400&fit=crop" alt="Excavator digging utility trench" class="feature-img">
+                    <div class="p-6">
+                        <h3 class="text-xl font-semibold mb-2">📄 Bid Package Export</h3>
+                        <p class="text-slate-400">Generate professional bid packages with detailed quantities, cost estimates, and project summaries.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">How It Works</h2>
+                <p class="text-xl text-slate-400">From plans to bid-ready estimates in 3 simple steps</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-blue-600 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">1</div>
+                    <h3 class="text-2xl font-semibold mb-3">Upload Your Plans</h3>
+                    <p class="text-slate-400 mb-4">Drop in PDFs, DWG files, or LandXML. GradeIQ supports all major plan formats.</p>
+                    <img src="https://images.unsplash.com/photo-1721244654392-9c912a6eb236?w=400&h=300&fit=crop" alt="Blueprint example" class="rounded-lg mx-auto border border-slate-700">
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-orange-500 to-orange-600 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">2</div>
+                    <h3 class="text-2xl font-semibold mb-3">AI Analyzes Everything</h3>
+                    <p class="text-slate-400 mb-4">Our AI detects utilities, contours, grading, and extracts all quantities automatically.</p>
+                    <img src="https://images.unsplash.com/photo-1652303518379-c0ef1c9fb2b1?w=400&h=300&fit=crop" alt="Construction workers with equipment" class="rounded-lg mx-auto border border-slate-700">
+                </div>
+
+                <div class="text-center">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-green-600 rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">3</div>
+                    <h3 class="text-2xl font-semibold mb-3">Get Bid-Ready Estimates</h3>
+                    <p class="text-slate-400 mb-4">Review, adjust, and export professional bid packages in minutes, not days.</p>
+                    <img src="https://images.unsplash.com/photo-1581674662583-5e89b374fae6?w=400&h=300&fit=crop" alt="Reviewing plans with magnifying glass" class="rounded-lg mx-auto border border-slate-700">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" class="py-20 px-4 sm:px-6 lg:px-8 bg-slate-900/50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl sm:text-5xl font-bold mb-4">Simple, Transparent Pricing</h2>
+                <p class="text-xl text-slate-400">Start free, scale as you grow</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <div class="p-8 bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-2">Starter</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">$99</span>
+                        <span class="text-slate-400">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            5 projects/month
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            AI plan recognition
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Basic takeoffs
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Email support
+                        </li>
+                    </ul>
+                    <a href="/app" class="block w-full py-3 px-4 bg-slate-700 hover:bg-slate-600 rounded-lg font-medium text-center transition">
+                        Start Free Trial
+                    </a>
+                </div>
+
+                <div class="p-8 bg-gradient-to-br from-blue-500/10 to-orange-500/10 border-2 border-blue-500 rounded-xl relative">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 px-4 py-1 bg-gradient-to-r from-blue-500 to-orange-500 rounded-full text-sm font-medium">
+                        Most Popular
+                    </div>
+                    <h3 class="text-2xl font-bold mb-2">Professional</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">$299</span>
+                        <span class="text-slate-400">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Unlimited projects
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Advanced AI analysis
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            All takeoff types
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Priority support
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            API access
+                        </li>
+                    </ul>
+                    <a href="/app" class="block w-full py-3 px-4 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 rounded-lg font-medium text-center transition">
+                        Start Free Trial
+                    </a>
+                </div>
+
+                <div class="p-8 bg-slate-800/50 backdrop-blur border border-slate-700 rounded-xl">
+                    <h3 class="text-2xl font-bold mb-2">Enterprise</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold">Custom</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Everything in Pro
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Custom integrations
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            Dedicated support
+                        </li>
+                        <li class="flex items-start gap-2 text-slate-300">
+                            <svg class="w-5 h-5 text-green-400 mt-0.5 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                            </svg>
+                            SLA guarantee
+                        </li>
+                    </ul>
+                    <a href="mailto:sales@gradeiq.ai" class="block w-full py-3 px-4 bg-slate-700 hover:bg-slate-600 rounded-lg font-medium text-center transition">
+                        Contact Sales
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-blue-500/10 to-orange-500/10">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-4xl sm:text-5xl font-bold mb-6">Ready to Win More Bids?</h2>
+            <p class="text-xl text-slate-300 mb-8">Join contractors saving 80% of their time on takeoffs</p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="/app" class="px-8 py-4 bg-gradient-to-r from-blue-500 to-blue-600 hover:from-blue-600 hover:to-blue-700 rounded-lg font-medium text-lg transition flex items-center gap-2">
+                    Start Free Trial
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7l5 5m0 0l-5 5m5-5H6"></path>
+                    </svg>
+                </a>
+                <a href="mailto:sales@gradeiq.ai" class="px-8 py-4 bg-slate-800 hover:bg-slate-700 rounded-lg font-medium text-lg transition">
+                    Contact Sales
+                </a>
+            </div>
+            <p class="text-sm text-slate-400 mt-6">14-day free trial • No credit card required • Cancel anytime</p>
+        </div>
+    </section>
+
+    <footer class="py-12 px-4 sm:px-6 lg:px-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <div class="flex items-center gap-2 mb-4">
+                        <div class="w-8 h-8 bg-gradient-to-br from-blue-500 to-orange-500 rounded-lg flex items-center justify-center">
+                            <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                            </svg>
+                        </div>
+                        <span class="font-bold text-lg">GradeIQ AI</span>
+                    </div>
+                    <p class="text-slate-400 text-sm">AI-powered takeoff software for civil contractors.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Product</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="#features" class="hover:text-white transition">Features</a></li>
+                        <li><a href="#pricing" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="/app" class="hover:text-white transition">Sign In</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Company</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">About</a></li>
+                        <li><a href="mailto:support@gradeiq.ai" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-slate-400 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 border-t border-slate-800 text-center text-slate-400 text-sm">
+                <p>© 2026 GradeIQ AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
